@@ -1,0 +1,18 @@
+{
+  "_comentario": "Quem recebe cada tipo de solicitação. Troque os e-mails pelos reais da operação.",
+  "limiar_confianca": 0.6,
+  "triagem_manual": {
+    "equipe": "CCO - Triagem",
+    "email": "cco.triagem@exemplo-motiva.com.br"
+  },
+  "copia_prioridade_alta": "cco.plantao@exemplo-motiva.com.br",
+  "prazo_horas": { "alta": 4, "media": 48, "baixa": 168 },
+  "equipes": {
+    "pavimento":         { "equipe": "Conservação de Pavimento", "email": "pavimento@exemplo-motiva.com.br" },
+    "sinalizacao":       { "equipe": "Sinalização Viária",       "email": "sinalizacao@exemplo-motiva.com.br" },
+    "defensa":           { "equipe": "Dispositivos de Segurança", "email": "defensas@exemplo-motiva.com.br" },
+    "drenagem":          { "equipe": "Drenagem e Obras de Arte", "email": "drenagem@exemplo-motiva.com.br" },
+    "iluminacao":        { "equipe": "Iluminação e Elétrica",    "email": "iluminacao@exemplo-motiva.com.br" },
+    "conservacao_verde": { "equipe": "Conservação Verde",        "email": "conservacao.verde@exemplo-motiva.com.br" }
+  }
+}

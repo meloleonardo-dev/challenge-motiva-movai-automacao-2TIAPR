@@ -1,0 +1,21 @@
+{
+  "_comentario": "Premissas da estimativa de ganho do encerramento de OS. São ESTIMATIVAS do grupo, a validar com a operação da Motiva (cronometrar 20 fichas reais no processo atual).",
+  "fichas_por_dia": 40,
+  "dias_uteis_mes": 22,
+  "horas_produtivas_por_operador_dia": 6,
+  "taxa_excecao_padrao": 0.3,
+  "manual_min": {
+    "Receber a ficha e localizar o protocolo": 3,
+    "Conferir local, datas, assinatura e prazo": 4,
+    "Digitar a execução e atualizar o status": 5,
+    "Redigir o relatório de encerramento": 8,
+    "Responder ao solicitante": 4
+  },
+  "manual_excecao_min": 12,
+  "automatizado_min": {
+    "Receber, ler e conferir (sistema)": 0,
+    "Redigir relatório e resposta (IA)": 0,
+    "Supervisor lê a sugestão e aprova": 1.5
+  },
+  "automatizado_excecao_min": 4
+}

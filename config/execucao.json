@@ -1,0 +1,12 @@
+{
+  "_comentario": "Regras do encerramento de ordens de serviço (Sprint 2). Pode ser alterado sem mexer no código.",
+  "limiar_leitura": 0.6,
+  "tolerancia_km": 0.5,
+  "campos_obrigatorios": ["protocolo", "rodovia", "km", "servico_executado", "situacao", "fim", "responsavel", "assinada"],
+  "exigir_justificativa_fora_prazo": true,
+  "exigir_justificativa_ao_mudar_acao": true,
+  "aprovadores": {
+    "rafael": { "nome": "Rafael Lima", "cargo": "Supervisor do CCO" },
+    "ana": { "nome": "Ana Prado", "cargo": "Coordenadora de Conservação" }
+  }
+}

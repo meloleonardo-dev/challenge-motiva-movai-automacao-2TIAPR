@@ -1,0 +1,27 @@
+MOTIVA - SPRINT 2: AUTOMATIZAR UMA TAREFA DE CAMPO (ENCERRAMENTO DA ORDEM DE SERVIÇO)
+
+INTEGRANTES
+Leonardo Melo - RM 567097
+Luna Oliveira - RM 564215
+Mario Antônio Oliveira (Scrum Master) - RM 567713
+Vinicius Augusto Silva - RM 566830
+
+VÍDEO DA DEMONSTRAÇÃO
+https://youtu.be/a3CJYBuc8R4
+
+REPOSITÓRIO (Python)
+https://github.com/meloleonardo-dev/challenge-motiva-movai-automacao-2TIAPR
+Repositório novo, com a versão da Sprint 2. Ele contém e evolui o código da Sprint 1, que está em:
+https://github.com/viniciusaugustosilvasilva-crypto/motiva-sprint1
+
+ONDE ENCONTRAR CADA ENTREGA
+- Repositório atualizado e instruções para rodar: README.md
+- Desenho do fluxo: docs/encerramento.md e docs/encerramento-antes.png / docs/encerramento-depois.png
+- Estimativa de ganho em relação ao processo manual: docs/ganho.md (e o comando: python -m solicitacoes ganho)
+- Vídeo: link acima
+
+REQUISITOS
+- Regra de decisão e exceções: src/solicitacoes/regras_execucao.py e config/execucao.json
+- IA lendo documento de campo (PDF e foto) e gerando texto: src/solicitacoes/leitura.py e redacao.py
+- Aprovação humana antes da ação final: src/solicitacoes/execucao.py (FluxoExecucao.decidir)
+- Disparo pelo agente e pela interface: src/solicitacoes/agente_voz.py e painel.py

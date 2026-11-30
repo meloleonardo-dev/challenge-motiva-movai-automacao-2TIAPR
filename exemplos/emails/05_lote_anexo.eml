@@ -1,0 +1,28 @@
+From:
+ =?utf-8?q?Supervis=C3=A3o?= Trecho Norte <sup.norte@exemplo-motiva.com.br>
+To: manutencao@exemplo-motiva.com.br
+Subject: Lote de =?utf-8?q?pend=C3=AAncias_da_inspe=C3=A7=C3=A3o?=
+Date: Wed, 14 Oct 2026 14:20:14 -0300
+Message-ID: <179199841486.263.6131785847119091828@exemplo.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1491645141889180662=="
+
+--===============1491645141889180662==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Segue em anexo a planilha com as pend=C3=AAncias encontradas na inspe=C3=A7=
+=C3=A3o de hoje.
+
+--===============1491645141889180662==
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="pendencias_inspecao.csv"
+MIME-Version: 1.0
+
+ZGVzY3JpY2FvO3JvZG92aWE7a207c2VudGlkbztzb2xpY2l0YW50ZQpCdWVpcm8gZW50dXBpZG8g
+Y2F1c2FuZG8gw6FndWEgbmEgcGlzdGE7U1AtMzMwOzExOCw1O0NhcGl0YWw7SW5zcGV0b3IgUGF1
+bG8KRmFpeGEgZGUgcGVkZXN0cmUgYXBhZ2FkYSBuYSBtYXJnaW5hbDtTUC0zMzA7MTIxO0ludGVy
+aW9yO0luc3BldG9yIFBhdWxvCg==
+
+--===============1491645141889180662==--
